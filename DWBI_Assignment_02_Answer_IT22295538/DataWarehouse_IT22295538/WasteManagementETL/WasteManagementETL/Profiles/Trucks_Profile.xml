@@ -1,0 +1,506 @@
+<?xml version="1.0"?>
+<DataProfile xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.microsoft.com/sqlserver/2008/DataDebugger/">
+  <ProfileVersion>1.0</ProfileVersion>
+  <DataSources>
+    <DtsDataSource ID="{3D0B075A-0E00-462E-B649-DD0F3FFF7E25}" Name="BinSensor_Profile.xml">
+      <DtsConnectionManagerID>BinSensor_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{350764B9-7C0B-4403-A432-E114ADF6D701}" Name="Collections_Profile.xml">
+      <DtsConnectionManagerID>Collections_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{8C5A0B51-D7EB-4E07-8CE9-5310F8CAAE7B}" Name="Complaints_Profile.xml">
+      <DtsConnectionManagerID>Complaints_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{FE647FCE-5791-4E3D-A0A2-DB7DEBE69372}" Name="Drivers_Profile.xml">
+      <DtsConnectionManagerID>Drivers_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{1D880D70-2A61-46AD-9B30-8C900FAEAC22}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{295D3A89-94D1-4F84-ABAE-330E50230DB6}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 1">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 1</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{2EAB6E8B-F0EC-436D-88F8-CCAAA2D78AAD}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 2">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 2</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 3">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 3</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{56DDC054-2E1A-4B7E-B534-CDEFCCE53539}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 4">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 4</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{02D31E76-706E-47D5-98EB-DD799211EA49}" Name="Maintenance_Profile.xml">
+      <DtsConnectionManagerID>Maintenance_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{0E0C71FE-BA65-4D26-A57C-B8E0276820F2}" Name="Pofile_Collections">
+      <DtsConnectionManagerID>Pofile_Collections</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{C0ED65D3-644E-4500-90E3-9E01923B12EF}" Name="Trucks_Profile.xml">
+      <DtsConnectionManagerID>Trucks_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+  </DataSources>
+  <DataProfileInput>
+    <ProfileMode>Exact</ProfileMode>
+    <Timeout>0</Timeout>
+    <Requests>
+      <ColumnNullRatioProfileRequest ID="NullRatioReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgTruck" />
+        <Column IsWildCard="true" />
+      </ColumnNullRatioProfileRequest>
+      <ColumnStatisticsProfileRequest ID="StatisticsReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgTruck" />
+        <Column IsWildCard="true" />
+      </ColumnStatisticsProfileRequest>
+      <ColumnLengthDistributionProfileRequest ID="LengthDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgTruck" />
+        <Column IsWildCard="true" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+      </ColumnLengthDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgTruck" />
+        <Column IsWildCard="true" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnPatternProfileRequest ID="PatternReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgTruck" />
+        <Column IsWildCard="true" />
+        <MaxNumberOfPatterns>10</MaxNumberOfPatterns>
+        <PercentageDataCoverageDesired>95</PercentageDataCoverageDesired>
+        <CaseSensitive>false</CaseSensitive>
+        <Delimiters> \t\r\n</Delimiters>
+        <Symbols>,.;:-"'`~=&amp;/\\@!?()&lt;&gt;[]{}|#*^%</Symbols>
+        <TagTableName />
+      </ColumnPatternProfileRequest>
+      <CandidateKeyProfileRequest ID="KeyReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgTruck" />
+        <KeyColumns>
+          <Column IsWildCard="true" />
+        </KeyColumns>
+        <ThresholdSetting>Specified</ThresholdSetting>
+        <KeyStrengthThreshold>0.95</KeyStrengthThreshold>
+        <VerifyOutputInFastMode>false</VerifyOutputInFastMode>
+        <MaxNumberOfViolations>100</MaxNumberOfViolations>
+      </CandidateKeyProfileRequest>
+    </Requests>
+  </DataProfileInput>
+  <DataProfileOutput>
+    <Profiles>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="truck_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="purchase_date" SqlDbType="Date" MaxLength="0" Precision="255" Scale="255" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="capacity_kg" SqlDbType="Decimal" MaxLength="0" Precision="10" Scale="2" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="current_driver_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="status" SqlDbType="VarChar" MaxLength="20" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnStatisticsProfile IsExact="true" ProfileRequestID="StatisticsReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="purchase_date" SqlDbType="Date" MaxLength="0" Precision="255" Scale="255" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <MinValue>2023-03-15T00:00:00.0000000</MinValue>
+        <MaxValue>2024-12-08T00:00:00.0000000</MaxValue>
+      </ColumnStatisticsProfile>
+      <ColumnStatisticsProfile IsExact="true" ProfileRequestID="StatisticsReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="capacity_kg" SqlDbType="Decimal" MaxLength="0" Precision="10" Scale="2" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <MinValue>5250.29</MinValue>
+        <MaxValue>9631.26</MaxValue>
+        <Mean>7439.497</Mean>
+        <StdDev>1413.26887971857</StdDev>
+      </ColumnStatisticsProfile>
+      <ColumnLengthDistributionProfile ProfileRequestID="LengthDistReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="truck_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <MinLength>8</MinLength>
+        <MaxLength>8</MaxLength>
+        <LengthDistribution>
+          <LengthDistributionItem>
+            <Length>8</Length>
+            <Count>20</Count>
+          </LengthDistributionItem>
+        </LengthDistribution>
+      </ColumnLengthDistributionProfile>
+      <ColumnLengthDistributionProfile ProfileRequestID="LengthDistReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="current_driver_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <MinLength>7</MinLength>
+        <MaxLength>7</MaxLength>
+        <LengthDistribution>
+          <LengthDistributionItem>
+            <Length>7</Length>
+            <Count>20</Count>
+          </LengthDistributionItem>
+        </LengthDistribution>
+      </ColumnLengthDistributionProfile>
+      <ColumnLengthDistributionProfile ProfileRequestID="LengthDistReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="status" SqlDbType="VarChar" MaxLength="20" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <MinLength>6</MinLength>
+        <MaxLength>11</MaxLength>
+        <LengthDistribution>
+          <LengthDistributionItem>
+            <Length>6</Length>
+            <Count>16</Count>
+          </LengthDistributionItem>
+          <LengthDistributionItem>
+            <Length>11</Length>
+            <Count>4</Count>
+          </LengthDistributionItem>
+        </LengthDistribution>
+      </ColumnLengthDistributionProfile>
+      <CandidateKeyProfile IsExact="true" ProfileRequestID="KeyReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <KeyColumns>
+          <Column Name="truck_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        </KeyColumns>
+        <IsExactKey>true</IsExactKey>
+      </CandidateKeyProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="truck_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>20</NumberOfDistinctValues>
+        <ValueDistribution>
+          <ValueDistributionItem>
+            <Value>TRUCK_01</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_02</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_03</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_04</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_05</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_06</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_07</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_08</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_09</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_10</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_11</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_12</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_13</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_14</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_15</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_16</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_17</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_18</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_19</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>TRUCK_20</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+        </ValueDistribution>
+      </ColumnValueDistributionProfile>
+      <CandidateKeyProfile IsExact="true" ProfileRequestID="KeyReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <KeyColumns>
+          <Column Name="purchase_date" SqlDbType="Date" MaxLength="0" Precision="255" Scale="255" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        </KeyColumns>
+        <IsExactKey>true</IsExactKey>
+      </CandidateKeyProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="purchase_date" SqlDbType="Date" MaxLength="0" Precision="255" Scale="255" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>20</NumberOfDistinctValues>
+        <ValueDistribution>
+          <ValueDistributionItem>
+            <Value>2023-03-15T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-03-17T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-05-07T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-05-20T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-06-14T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-07-21T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-08-04T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-09-26T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-10-21T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-11-02T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-12-04T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2023-12-15T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2024-04-04T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2024-06-12T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2024-07-06T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2024-07-29T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2024-07-31T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2024-08-27T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2024-11-01T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>2024-12-08T00:00:00.0000000</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+        </ValueDistribution>
+      </ColumnValueDistributionProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="current_driver_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>15</NumberOfDistinctValues>
+        <ValueDistribution>
+          <ValueDistributionItem>
+            <Value>DRV_001</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_005</Value>
+            <Count>2</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_006</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_008</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_011</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_013</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_014</Value>
+            <Count>2</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_017</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_018</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_024</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_025</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_026</Value>
+            <Count>2</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_028</Value>
+            <Count>2</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_029</Value>
+            <Count>1</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>DRV_030</Value>
+            <Count>2</Count>
+          </ValueDistributionItem>
+        </ValueDistribution>
+      </ColumnValueDistributionProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="status" SqlDbType="VarChar" MaxLength="20" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>2</NumberOfDistinctValues>
+        <ValueDistribution>
+          <ValueDistributionItem>
+            <Value>ACTIVE</Value>
+            <Count>16</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>MAINTENANCE</Value>
+            <Count>4</Count>
+          </ValueDistributionItem>
+        </ValueDistribution>
+      </ColumnValueDistributionProfile>
+      <ColumnPatternProfile ProfileRequestID="PatternReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="truck_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <TopRegexPatterns>
+          <PatternDistributionItem>
+            <RegexText>TRUCK_\d\d</RegexText>
+            <Frequency>100</Frequency>
+          </PatternDistributionItem>
+        </TopRegexPatterns>
+      </ColumnPatternProfile>
+      <ColumnPatternProfile ProfileRequestID="PatternReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="current_driver_id" SqlDbType="VarChar" MaxLength="10" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <TopRegexPatterns>
+          <PatternDistributionItem>
+            <RegexText>DRV_0\d\d</RegexText>
+            <Frequency>100</Frequency>
+          </PatternDistributionItem>
+        </TopRegexPatterns>
+      </ColumnPatternProfile>
+      <ColumnPatternProfile ProfileRequestID="PatternReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgTruck" RowCount="20" />
+        <Column Name="status" SqlDbType="VarChar" MaxLength="20" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <TopRegexPatterns>
+          <PatternDistributionItem>
+            <RegexText>ACTIVE</RegexText>
+            <Frequency>80</Frequency>
+          </PatternDistributionItem>
+          <PatternDistributionItem>
+            <RegexText>MAINTENANCE</RegexText>
+            <Frequency>20</Frequency>
+          </PatternDistributionItem>
+        </TopRegexPatterns>
+      </ColumnPatternProfile>
+    </Profiles>
+  </DataProfileOutput>
+</DataProfile>

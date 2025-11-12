@@ -1,0 +1,345 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="828e0fe0-52b0-4728-91d4-bdcae876ee59" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Fact Waste Operations</ID>
+  <Name>Fact Waste Operations</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-953" scrolltop="-5056" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="14309" y="15113" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactWasteOperations" left="-22" top="-4064" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="4636" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00001c12000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_FactWasteOperations" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-953</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-5056</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-22</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-4064</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="7ed349fe-f846-427f-91c9-e95fd26f781e">
+    <DataSourceViewID>DSV_Waste Management DW</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="83719a39-a12a-45ca-83cc-203afd1dae00">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="8ba441b2-b003-43ca-aa23-ab137d696f3e">
+      <ID>Operation Sk</ID>
+      <Name>Operation Sk</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ebbb4075-b255-4b7f-9910-22d211d73608">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5fdd61f5-bd54-4ba9-9f21-055b7570bd08">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>operation_sk</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="0b0932e6-ccea-498e-b418-2b241ee13186">
+          <AttributeID>Maintenance Sk</AttributeID>
+          <Name>Maintenance Sk</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="ddceb726-83ea-45f3-8c2d-e9a0d6bec124">
+          <AttributeID>Bin Id</AttributeID>
+          <Name>Bin Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="42ee0183-1132-4577-81b1-53790a69c493">
+          <AttributeID>Driver Sk</AttributeID>
+          <Name>Driver Sk</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="bb8560a8-ebe7-4233-a203-bd132316fde3">
+          <AttributeID>Complaint Sk</AttributeID>
+          <Name>Complaint Sk</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1f256a28-3d54-45e4-88e3-93b465cee9a9">
+          <AttributeID>Truck Sk</AttributeID>
+          <Name>Truck Sk</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="86698e0b-d171-4a9e-ac14-a0f712514402">
+          <AttributeID>Date Sk</AttributeID>
+          <Name>Date Sk</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d8bce152-815a-439d-823c-e2300af19ec7">
+          <AttributeID>Collection Id</AttributeID>
+          <Name>Collection Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="696c18b7-45fb-454c-953b-78f5f5667c47">
+          <AttributeID>Zone Id</AttributeID>
+          <Name>Zone Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1a5399f3-55be-48a6-9db3-fdbc3c69f860">
+          <AttributeID>Collection Weight Kg</AttributeID>
+          <Name>Collection Weight Kg</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="8e382746-08e8-4bb1-b524-d2824d21ecd8">
+          <AttributeID>Bin Fill Percentage</AttributeID>
+          <Name>Bin Fill Percentage</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="03f0a7fc-8c87-4dfb-8a1c-fe701f292e42">
+          <AttributeID>Days Since Last Collection</AttributeID>
+          <Name>Days Since Last Collection</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d22e37de-5c0e-44ac-b5e9-c052fcbf1e5e">
+          <AttributeID>Maintenance Age Days</AttributeID>
+          <Name>Maintenance Age Days</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="97a4e135-478c-4b98-9e58-6a7bc181ec62">
+      <ID>Maintenance Sk</ID>
+      <Name>Maintenance Sk</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e390a1e0-7c7c-4a29-9ddd-84e875e7fe78">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f6be0527-0a28-49ec-95cf-fce97766ccc2">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>maintenance_sk</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="ad910b40-29e6-4345-9c33-ff8d9d5c23bf">
+      <ID>Bin Id</ID>
+      <Name>Bin Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1edd4bbc-3b7f-4e2a-9fa4-329a3e58d341">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9a287e3d-984d-4d55-923f-f23e3bfc8655">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>bin_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="09e8b536-306a-42f8-8116-b7e1fa5c70f7">
+      <ID>Driver Sk</ID>
+      <Name>Driver Sk</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="518c6298-683e-4c46-8fd7-180f8bbcfd22">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="95b29a85-4d92-4445-b98d-5f88ade5d604">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>driver_sk</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="94f7b349-8f93-4a42-879d-0a790e358961">
+      <ID>Complaint Sk</ID>
+      <Name>Complaint Sk</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="bca9dbc8-cbd3-44d9-bec1-94ac0bc3f6bc">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b53b3f2f-c6f4-4e37-a3bb-4794e942df60">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>complaint_sk</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a3164d36-7bd9-4eaf-b65f-bdbe15b1f1dd">
+      <ID>Truck Sk</ID>
+      <Name>Truck Sk</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3f803bc3-f803-4a35-a8ca-8232fba8bd1b">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4d47e74e-bd10-4499-9240-6cc8bf8d460f">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>truck_sk</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d880cf6b-6e2f-4d37-b91f-4a88b62e5568">
+      <ID>Date Sk</ID>
+      <Name>Date Sk</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6546a0a1-cede-4fcf-a0d4-d02e362fb434">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="71f3b167-04c7-438a-a780-964163af73b2">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>date_sk</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a6afea5c-ea00-45e8-ba62-a8c34d45590a">
+      <ID>Collection Id</ID>
+      <Name>Collection Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="0ab186e9-d9db-41bd-8d1e-92f134c65809">
+          <DataType>WChar</DataType>
+          <DataSize>20</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="95d51193-0f8b-4b5f-b09e-7e56c7f332e1">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>collection_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="0a864d19-8913-410c-88d7-fb938f728281">
+      <ID>Zone Id</ID>
+      <Name>Zone Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="45dd6aba-29e3-42d1-a2dd-14faebfcd7d1">
+          <DataType>WChar</DataType>
+          <DataSize>10</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a2e6d975-be80-49fc-9038-77e3ee766f9b">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>zone_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="58b7844c-43d6-4ab1-a7e1-5da2aba67d28">
+      <ID>Collection Weight Kg</ID>
+      <Name>Collection Weight Kg</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="87148ec3-a1c6-4ffa-9569-60cc321db840">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="88e0cc1a-9810-410f-aafe-eae7adb82f6f">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>collection_weight_kg</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a4f19e2e-f649-4579-b7ab-007221caf786">
+      <ID>Bin Fill Percentage</ID>
+      <Name>Bin Fill Percentage</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2db72cf8-d6e3-46e6-8bbf-af37d89b2dc9">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="570e908a-c6fd-40a7-9e31-8654f1506e1c">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>bin_fill_percentage</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f6b04a56-6615-4018-aba8-cc7d9f009189">
+      <ID>Days Since Last Collection</ID>
+      <Name>Days Since Last Collection</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="214e3741-a1d7-47ca-a026-ad2d05deb640">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3a4528a8-7674-4080-be07-6a28f944b744">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>days_since_last_collection</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d02eb102-79c9-4cb8-8a65-6458bfa85fb8">
+      <ID>Maintenance Age Days</ID>
+      <Name>Maintenance Age Days</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2ad63d0b-5288-4f76-8e3b-4f9cef165467">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="d67a9898-7db7-4582-a0bf-032cc934ddaf">
+            <TableID>dbo_FactWasteOperations</TableID>
+            <ColumnID>maintenance_age_days</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

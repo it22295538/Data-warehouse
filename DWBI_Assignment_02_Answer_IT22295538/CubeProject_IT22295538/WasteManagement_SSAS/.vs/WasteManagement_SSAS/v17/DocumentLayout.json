@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D2B221B0-8135-FAF6-2024-DBAEAA5F7DE0}|WasteManagement_SSAS\\WasteManagement_SSAS.dwproj|C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D2B221B0-8135-FAF6-2024-DBAEAA5F7DE0}|WasteManagement_SSAS\\WasteManagement_SSAS.dwproj|solutionrelative:WasteManagement_SSAS\\Dim Date.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2B221B0-8135-FAF6-2024-DBAEAA5F7DE0}|WasteManagement_SSAS\\WasteManagement_SSAS.dwproj|C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\CUBE_Waste Management DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D2B221B0-8135-FAF6-2024-DBAEAA5F7DE0}|WasteManagement_SSAS\\WasteManagement_SSAS.dwproj|solutionrelative:WasteManagement_SSAS\\CUBE_Waste Management DW.cube||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2B221B0-8135-FAF6-2024-DBAEAA5F7DE0}|WasteManagement_SSAS\\WasteManagement_SSAS.dwproj|C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\DSV_Waste Management DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D2B221B0-8135-FAF6-2024-DBAEAA5F7DE0}|WasteManagement_SSAS\\WasteManagement_SSAS.dwproj|solutionrelative:WasteManagement_SSAS\\DSV_Waste Management DW.dsv||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D2B221B0-8135-FAF6-2024-DBAEAA5F7DE0}|WasteManagement_SSAS\\WasteManagement_SSAS.dwproj|C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\Dim Maintenance.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design",
+      "RelativeMoniker": "D:0:0:{D2B221B0-8135-FAF6-2024-DBAEAA5F7DE0}|WasteManagement_SSAS\\WasteManagement_SSAS.dwproj|solutionrelative:WasteManagement_SSAS\\Dim Maintenance.dim||{B4191D15-2D32-45F2-906F-E91BBAAA6059}|Design"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dim Date.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\Dim Date.dim",
+              "RelativeDocumentMoniker": "WasteManagement_SSAS\\Dim Date.dim",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\Dim Date.dim [Design]",
+              "RelativeToolTip": "WasteManagement_SSAS\\Dim Date.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-17T10:18:58.766Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dim Maintenance.dim [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\Dim Maintenance.dim",
+              "RelativeDocumentMoniker": "WasteManagement_SSAS\\Dim Maintenance.dim",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\Dim Maintenance.dim [Design]",
+              "RelativeToolTip": "WasteManagement_SSAS\\Dim Maintenance.dim [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-16T16:55:02.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DSV_Waste Management DW.dsv [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\DSV_Waste Management DW.dsv",
+              "RelativeDocumentMoniker": "WasteManagement_SSAS\\DSV_Waste Management DW.dsv",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\DSV_Waste Management DW.dsv [Design]",
+              "RelativeToolTip": "WasteManagement_SSAS\\DSV_Waste Management DW.dsv [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-16T10:34:02.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CUBE_Waste Management DW.cube [Design]",
+              "DocumentMoniker": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\CUBE_Waste Management DW.cube",
+              "RelativeDocumentMoniker": "WasteManagement_SSAS\\CUBE_Waste Management DW.cube",
+              "ToolTip": "C:\\Users\\ASUS\\Desktop\\DWBI_Assignment_02_Answer_IT22295538\\CubeProject_IT22295538\\WasteManagement_SSAS\\WasteManagement_SSAS\\CUBE_Waste Management DW.cube [Design]",
+              "RelativeToolTip": "WasteManagement_SSAS\\CUBE_Waste Management DW.cube [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-05-16T10:10:39.351Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

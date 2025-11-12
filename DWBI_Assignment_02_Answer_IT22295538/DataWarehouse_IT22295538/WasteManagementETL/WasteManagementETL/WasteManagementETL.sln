@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35828.75 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "WasteManagementETL", "WasteManagementETL\WasteManagementETL.dtproj", "{71F40FC6-2989-53D5-9DF1-B5ED581D39F0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{71F40FC6-2989-53D5-9DF1-B5ED581D39F0}.Development|Default.ActiveCfg = Development
+		{71F40FC6-2989-53D5-9DF1-B5ED581D39F0}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2A8FBCC5-9130-4B82-9A0A-9A29D4D96ACE}
+	EndGlobalSection
+EndGlobal

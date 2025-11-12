@@ -1,0 +1,801 @@
+<?xml version="1.0"?>
+<DataProfile xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.microsoft.com/sqlserver/2008/DataDebugger/">
+  <ProfileVersion>1.0</ProfileVersion>
+  <DataSources>
+    <DtsDataSource ID="{3D0B075A-0E00-462E-B649-DD0F3FFF7E25}" Name="BinSensor_Profile.xml">
+      <DtsConnectionManagerID>BinSensor_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{350764B9-7C0B-4403-A432-E114ADF6D701}" Name="Collections_Profile.xml">
+      <DtsConnectionManagerID>Collections_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{8C5A0B51-D7EB-4E07-8CE9-5310F8CAAE7B}" Name="Complaints_Profile.xml">
+      <DtsConnectionManagerID>Complaints_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{FE647FCE-5791-4E3D-A0A2-DB7DEBE69372}" Name="Drivers_Profile.xml">
+      <DtsConnectionManagerID>Drivers_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{1D880D70-2A61-46AD-9B30-8C900FAEAC22}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{295D3A89-94D1-4F84-ABAE-330E50230DB6}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 1">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 1</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{2EAB6E8B-F0EC-436D-88F8-CCAAA2D78AAD}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 2">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 2</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 3">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 3</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{56DDC054-2E1A-4B7E-B534-CDEFCCE53539}" Name="LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 4">
+      <DtsConnectionManagerID>LAPTOP-LUMBINI\SQLEXPRESS.WasteManagement_Staging 4</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{02D31E76-706E-47D5-98EB-DD799211EA49}" Name="Maintenance_Profile.xml">
+      <DtsConnectionManagerID>Maintenance_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{0E0C71FE-BA65-4D26-A57C-B8E0276820F2}" Name="Pofile_Collections">
+      <DtsConnectionManagerID>Pofile_Collections</DtsConnectionManagerID>
+    </DtsDataSource>
+    <DtsDataSource ID="{C0ED65D3-644E-4500-90E3-9E01923B12EF}" Name="Trucks_Profile.xml">
+      <DtsConnectionManagerID>Trucks_Profile.xml</DtsConnectionManagerID>
+    </DtsDataSource>
+  </DataSources>
+  <DataProfileInput>
+    <ProfileMode>Exact</ProfileMode>
+    <Timeout>0</Timeout>
+    <Requests>
+      <ColumnNullRatioProfileRequest ID="NullRatioReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgComplaint" />
+        <Column IsWildCard="true" />
+      </ColumnNullRatioProfileRequest>
+      <ColumnStatisticsProfileRequest ID="StatisticsReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgComplaint" />
+        <Column IsWildCard="true" />
+      </ColumnStatisticsProfileRequest>
+      <ColumnLengthDistributionProfileRequest ID="LengthDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgComplaint" />
+        <Column IsWildCard="true" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+      </ColumnLengthDistributionProfileRequest>
+      <ColumnValueDistributionProfileRequest ID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgComplaint" />
+        <Column IsWildCard="true" />
+        <Option>FrequentValues</Option>
+        <FrequentValueThreshold>0.001</FrequentValueThreshold>
+      </ColumnValueDistributionProfileRequest>
+      <ColumnPatternProfileRequest ID="PatternReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgComplaint" />
+        <Column IsWildCard="true" />
+        <MaxNumberOfPatterns>10</MaxNumberOfPatterns>
+        <PercentageDataCoverageDesired>95</PercentageDataCoverageDesired>
+        <CaseSensitive>false</CaseSensitive>
+        <Delimiters> \t\r\n</Delimiters>
+        <Symbols>,.;:-"'`~=&amp;/\\@!?()&lt;&gt;[]{}|#*^%</Symbols>
+        <TagTableName />
+      </ColumnPatternProfileRequest>
+      <CandidateKeyProfileRequest ID="KeyReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table Schema="dbo" Table="StgComplaint" />
+        <KeyColumns>
+          <Column IsWildCard="true" />
+        </KeyColumns>
+        <ThresholdSetting>Specified</ThresholdSetting>
+        <KeyStrengthThreshold>0.95</KeyStrengthThreshold>
+        <VerifyOutputInFastMode>false</VerifyOutputInFastMode>
+        <MaxNumberOfViolations>100</MaxNumberOfViolations>
+      </CandidateKeyProfileRequest>
+    </Requests>
+  </DataProfileInput>
+  <DataProfileOutput>
+    <Profiles>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="complaint_id" SqlDbType="Int" MaxLength="0" Precision="10" Scale="0" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="bin_id" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="type" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="timestamp" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="status" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnNullRatioProfile ProfileRequestID="NullRatioReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="citizen_id" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NullCount>0</NullCount>
+      </ColumnNullRatioProfile>
+      <ColumnStatisticsProfile IsExact="true" ProfileRequestID="StatisticsReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="complaint_id" SqlDbType="Int" MaxLength="0" Precision="10" Scale="0" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <MinValue>1</MinValue>
+        <MaxValue>4500</MaxValue>
+        <Mean>2250.5</Mean>
+        <StdDev>1299.03807360164</StdDev>
+      </ColumnStatisticsProfile>
+      <ColumnLengthDistributionProfile ProfileRequestID="LengthDistReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="bin_id" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <MinLength>7</MinLength>
+        <MaxLength>7</MaxLength>
+        <LengthDistribution>
+          <LengthDistributionItem>
+            <Length>7</Length>
+            <Count>4500</Count>
+          </LengthDistributionItem>
+        </LengthDistribution>
+      </ColumnLengthDistributionProfile>
+      <ColumnLengthDistributionProfile ProfileRequestID="LengthDistReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="type" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <MinLength>8</MinLength>
+        <MaxLength>15</MaxLength>
+        <LengthDistribution>
+          <LengthDistributionItem>
+            <Length>15</Length>
+            <Count>1139</Count>
+          </LengthDistributionItem>
+          <LengthDistributionItem>
+            <Length>13</Length>
+            <Count>1138</Count>
+          </LengthDistributionItem>
+          <LengthDistributionItem>
+            <Length>11</Length>
+            <Count>1075</Count>
+          </LengthDistributionItem>
+          <LengthDistributionItem>
+            <Length>8</Length>
+            <Count>1148</Count>
+          </LengthDistributionItem>
+        </LengthDistribution>
+      </ColumnLengthDistributionProfile>
+      <ColumnLengthDistributionProfile ProfileRequestID="LengthDistReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="timestamp" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <MinLength>19</MinLength>
+        <MaxLength>19</MaxLength>
+        <LengthDistribution>
+          <LengthDistributionItem>
+            <Length>19</Length>
+            <Count>4500</Count>
+          </LengthDistributionItem>
+        </LengthDistribution>
+      </ColumnLengthDistributionProfile>
+      <ColumnLengthDistributionProfile ProfileRequestID="LengthDistReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="status" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <MinLength>4</MinLength>
+        <MaxLength>11</MaxLength>
+        <LengthDistribution>
+          <LengthDistributionItem>
+            <Length>4</Length>
+            <Count>1508</Count>
+          </LengthDistributionItem>
+          <LengthDistributionItem>
+            <Length>11</Length>
+            <Count>1540</Count>
+          </LengthDistributionItem>
+          <LengthDistributionItem>
+            <Length>8</Length>
+            <Count>1452</Count>
+          </LengthDistributionItem>
+        </LengthDistribution>
+      </ColumnLengthDistributionProfile>
+      <ColumnLengthDistributionProfile ProfileRequestID="LengthDistReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="citizen_id" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <IgnoreLeadingSpace>false</IgnoreLeadingSpace>
+        <IgnoreTrailingSpace>true</IgnoreTrailingSpace>
+        <MinLength>8</MinLength>
+        <MaxLength>8</MaxLength>
+        <LengthDistribution>
+          <LengthDistributionItem>
+            <Length>8</Length>
+            <Count>4500</Count>
+          </LengthDistributionItem>
+        </LengthDistribution>
+      </ColumnLengthDistributionProfile>
+      <CandidateKeyProfile IsExact="true" ProfileRequestID="KeyReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <KeyColumns>
+          <Column Name="complaint_id" SqlDbType="Int" MaxLength="0" Precision="10" Scale="0" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        </KeyColumns>
+        <IsExactKey>true</IsExactKey>
+      </CandidateKeyProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="complaint_id" SqlDbType="Int" MaxLength="0" Precision="10" Scale="0" LCID="-1" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>4500</NumberOfDistinctValues>
+      </ColumnValueDistributionProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="bin_id" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>100</NumberOfDistinctValues>
+        <ValueDistribution>
+          <ValueDistributionItem>
+            <Value>BIN_084</Value>
+            <Count>47</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_059</Value>
+            <Count>54</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_021</Value>
+            <Count>39</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_054</Value>
+            <Count>39</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_092</Value>
+            <Count>45</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_048</Value>
+            <Count>50</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_044</Value>
+            <Count>44</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_052</Value>
+            <Count>33</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_082</Value>
+            <Count>48</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_011</Value>
+            <Count>45</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_036</Value>
+            <Count>60</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_043</Value>
+            <Count>45</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_016</Value>
+            <Count>51</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_061</Value>
+            <Count>42</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_045</Value>
+            <Count>53</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_020</Value>
+            <Count>54</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_066</Value>
+            <Count>48</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_001</Value>
+            <Count>34</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_085</Value>
+            <Count>34</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_074</Value>
+            <Count>55</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_057</Value>
+            <Count>51</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_060</Value>
+            <Count>49</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_083</Value>
+            <Count>59</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_078</Value>
+            <Count>32</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_097</Value>
+            <Count>55</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_088</Value>
+            <Count>44</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_073</Value>
+            <Count>47</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_058</Value>
+            <Count>35</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_072</Value>
+            <Count>57</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_098</Value>
+            <Count>54</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_094</Value>
+            <Count>50</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_075</Value>
+            <Count>47</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_099</Value>
+            <Count>44</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_077</Value>
+            <Count>34</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_089</Value>
+            <Count>40</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_049</Value>
+            <Count>41</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_014</Value>
+            <Count>47</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_055</Value>
+            <Count>35</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_031</Value>
+            <Count>45</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_005</Value>
+            <Count>56</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_013</Value>
+            <Count>39</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_042</Value>
+            <Count>40</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_015</Value>
+            <Count>52</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_029</Value>
+            <Count>48</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_006</Value>
+            <Count>62</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_087</Value>
+            <Count>46</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_079</Value>
+            <Count>41</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_003</Value>
+            <Count>53</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_030</Value>
+            <Count>43</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_053</Value>
+            <Count>48</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_027</Value>
+            <Count>36</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_047</Value>
+            <Count>47</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_064</Value>
+            <Count>40</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_069</Value>
+            <Count>49</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_023</Value>
+            <Count>51</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_070</Value>
+            <Count>52</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_018</Value>
+            <Count>34</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_019</Value>
+            <Count>55</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_039</Value>
+            <Count>41</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_002</Value>
+            <Count>40</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_068</Value>
+            <Count>43</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_062</Value>
+            <Count>39</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_041</Value>
+            <Count>44</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_032</Value>
+            <Count>51</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_012</Value>
+            <Count>41</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_081</Value>
+            <Count>41</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_051</Value>
+            <Count>41</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_028</Value>
+            <Count>52</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_024</Value>
+            <Count>38</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_056</Value>
+            <Count>26</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_091</Value>
+            <Count>51</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_067</Value>
+            <Count>54</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_096</Value>
+            <Count>54</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_050</Value>
+            <Count>40</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_022</Value>
+            <Count>37</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_080</Value>
+            <Count>45</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_007</Value>
+            <Count>36</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_040</Value>
+            <Count>46</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_008</Value>
+            <Count>43</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_071</Value>
+            <Count>35</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_004</Value>
+            <Count>46</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_037</Value>
+            <Count>48</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_009</Value>
+            <Count>38</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_090</Value>
+            <Count>43</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_017</Value>
+            <Count>48</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_026</Value>
+            <Count>46</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_038</Value>
+            <Count>35</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_034</Value>
+            <Count>52</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_063</Value>
+            <Count>41</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_095</Value>
+            <Count>51</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_046</Value>
+            <Count>43</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_033</Value>
+            <Count>44</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_035</Value>
+            <Count>40</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_086</Value>
+            <Count>44</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_065</Value>
+            <Count>51</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_025</Value>
+            <Count>47</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_093</Value>
+            <Count>40</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_100</Value>
+            <Count>48</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_010</Value>
+            <Count>43</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>BIN_076</Value>
+            <Count>36</Count>
+          </ValueDistributionItem>
+        </ValueDistribution>
+      </ColumnValueDistributionProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="type" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>4</NumberOfDistinctValues>
+        <ValueDistribution>
+          <ValueDistributionItem>
+            <Value>Missed Pickup</Value>
+            <Count>1138</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>Late Collection</Value>
+            <Count>1139</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>Overflow</Value>
+            <Count>1148</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>Damaged Bin</Value>
+            <Count>1075</Count>
+          </ValueDistributionItem>
+        </ValueDistribution>
+      </ColumnValueDistributionProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="timestamp" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>3540</NumberOfDistinctValues>
+      </ColumnValueDistributionProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="status" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>3</NumberOfDistinctValues>
+        <ValueDistribution>
+          <ValueDistributionItem>
+            <Value>Resolved</Value>
+            <Count>1452</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>In Progress</Value>
+            <Count>1540</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>Open</Value>
+            <Count>1508</Count>
+          </ValueDistributionItem>
+        </ValueDistribution>
+      </ColumnValueDistributionProfile>
+      <ColumnValueDistributionProfile IsExact="true" ProfileRequestID="ValueDistReq">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="citizen_id" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <NumberOfDistinctValues>3543</NumberOfDistinctValues>
+        <ValueDistribution>
+          <ValueDistributionItem>
+            <Value>CIT_4244</Value>
+            <Count>5</Count>
+          </ValueDistributionItem>
+          <ValueDistributionItem>
+            <Value>CIT_8431</Value>
+            <Count>5</Count>
+          </ValueDistributionItem>
+        </ValueDistribution>
+      </ColumnValueDistributionProfile>
+      <ColumnPatternProfile ProfileRequestID="PatternReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="bin_id" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <TopRegexPatterns>
+          <PatternDistributionItem>
+            <RegexText>BIN_\d\d\d</RegexText>
+            <Frequency>100</Frequency>
+          </PatternDistributionItem>
+        </TopRegexPatterns>
+      </ColumnPatternProfile>
+      <ColumnPatternProfile ProfileRequestID="PatternReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="type" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <TopRegexPatterns>
+          <PatternDistributionItem>
+            <RegexText>LATE COLLECTION</RegexText>
+            <Frequency>25</Frequency>
+          </PatternDistributionItem>
+          <PatternDistributionItem>
+            <RegexText>MISSED PICKUP</RegexText>
+            <Frequency>25</Frequency>
+          </PatternDistributionItem>
+          <PatternDistributionItem>
+            <RegexText>DAMAGED BIN</RegexText>
+            <Frequency>24</Frequency>
+          </PatternDistributionItem>
+          <PatternDistributionItem>
+            <RegexText>OVERFLOW</RegexText>
+            <Frequency>26</Frequency>
+          </PatternDistributionItem>
+        </TopRegexPatterns>
+      </ColumnPatternProfile>
+      <ColumnPatternProfile ProfileRequestID="PatternReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="timestamp" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <TopRegexPatterns>
+          <PatternDistributionItem>
+            <RegexText>2024-\d\d-\d\d \d\d:00:00</RegexText>
+            <Frequency>100</Frequency>
+          </PatternDistributionItem>
+        </TopRegexPatterns>
+      </ColumnPatternProfile>
+      <ColumnPatternProfile ProfileRequestID="PatternReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="status" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <TopRegexPatterns>
+          <PatternDistributionItem>
+            <RegexText>IN PROGRESS</RegexText>
+            <Frequency>34</Frequency>
+          </PatternDistributionItem>
+          <PatternDistributionItem>
+            <RegexText>RESOLVED</RegexText>
+            <Frequency>32</Frequency>
+          </PatternDistributionItem>
+          <PatternDistributionItem>
+            <RegexText>OPEN</RegexText>
+            <Frequency>34</Frequency>
+          </PatternDistributionItem>
+        </TopRegexPatterns>
+      </ColumnPatternProfile>
+      <ColumnPatternProfile ProfileRequestID="PatternReq" IsExact="true">
+        <DataSourceID>{F96C3F54-E1FB-4754-9F8E-BB04DBC4A256}</DataSourceID>
+        <Table DataSource="LAPTOP-LUMBINI\SQLEXPRESS" Database="WasteManagement_Staging" Schema="dbo" Table="StgComplaint" RowCount="4500" />
+        <Column Name="citizen_id" SqlDbType="NVarChar" MaxLength="255" Precision="255" Scale="255" LCID="1033" CodePage="0" IsNullable="true" StringCompareOptions="0" />
+        <TopRegexPatterns>
+          <PatternDistributionItem>
+            <RegexText>CIT_\d\d\d\d</RegexText>
+            <Frequency>100</Frequency>
+          </PatternDistributionItem>
+        </TopRegexPatterns>
+      </ColumnPatternProfile>
+    </Profiles>
+  </DataProfileOutput>
+</DataProfile>

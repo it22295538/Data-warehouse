@@ -1,0 +1,731 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="59a20b10-af34-4e1c-89b3-ad0028980e09" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>CUBE_Waste Management DW</ID>
+  <Name>CUBE_Waste Management DW</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="30" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-4174" scrolltop="-2229" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="86" x="19283" y="16298" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimDriver" left="6027" top="12827" logicalid="15" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimDriver" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimTruck" left="261" top="13274" logicalid="16" controlid="2" masterid="0" hint1="0" hint2="0" width="3366" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000260d00000a100000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimTruck" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactWasteOperations" left="5420" top="5427" logicalid="17" controlid="3" masterid="0" hint1="0" hint2="0" width="4636" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00001c12000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_FactWasteOperations" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimBin" left="5864" top="0" logicalid="18" controlid="4" masterid="0" hint1="0" hint2="0" width="3747" height="3027" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000a30e0000d30b0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimBin" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimMaintenance" left="11427" top="12827" logicalid="19" controlid="5" masterid="0" hint1="0" hint2="0" width="3789" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000cd0e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimMaintenance" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimDate" left="12456" top="5874" logicalid="20" controlid="6" masterid="0" hint1="0" hint2="0" width="3000" height="4106" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00000a100000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimDate" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimComplaint" left="20" top="5694" logicalid="21" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="4466" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000072110000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimComplaint" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7128" top="10127" logicalid="22" controlid="8" masterid="0" hint1="0" hint2="0" width="910" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactWaste__drive__65370702]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="3" sourceattachpoint="4" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7527" y="12827" />
+              <point x="7527" y="11627" />
+              <point x="7738" y="11627" />
+              <point x="7738" y="10427" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3327" top="14928" logicalid="23" controlid="9" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__DimTruck__curren__6754599E]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="2" sourceattachpoint="18" destattachpoint="17" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6027" y="15327" />
+              <point x="3627" y="15327" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1545" top="10127" logicalid="24" controlid="10" masterid="0" hint1="0" hint2="0" width="4843" height="3647" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactWaste__truck__6442E2C9]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="3" sourceattachpoint="4" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="1944" y="13274" />
+              <point x="1944" y="11851" />
+              <point x="6088" y="11851" />
+              <point x="6088" y="10427" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9088" top="10127" logicalid="25" controlid="11" masterid="0" hint1="0" hint2="0" width="4633" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactWaste__maint__662B2B3B]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="3" sourceattachpoint="6" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="13321" y="12827" />
+              <point x="13321" y="11627" />
+              <point x="9388" y="11627" />
+              <point x="9388" y="10427" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7338" top="2528" logicalid="26" controlid="12" masterid="0" hint1="0" hint2="0" width="799" height="3199" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactWaste__bin_i__634EBE90]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="3" sourceattachpoint="7" destattachpoint="8" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7737" y="3027" />
+              <point x="7737" y="4227" />
+              <point x="7738" y="4227" />
+              <point x="7738" y="5427" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="2720" top="7528" logicalid="27" controlid="13" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactWaste__compl__671F4F74]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="3" sourceattachpoint="17" destattachpoint="26" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3020" y="7927" />
+              <point x="5420" y="7927" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="9756" top="7528" logicalid="28" controlid="14" masterid="0" hint1="0" hint2="0" width="3000" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK__FactWaste__date___625A9A57]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="3" sourceattachpoint="16" destattachpoint="27" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="12456" y="7927" />
+              <point x="10056" y="7927" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-4174</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2229</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>86</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="209d4f7a-bd23-4c47-963e-f6461b4c90fc">
+      <ID>Fact Waste Operations</ID>
+      <Name>Fact Waste Operations</Name>
+      <DimensionID>Fact Waste Operations</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="317521a4-c621-45d5-b2f9-d54a327cc78d">
+          <AttributeID>Operation Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="28b050c9-2a5e-409d-a227-a54bf0725868">
+          <AttributeID>Maintenance Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="25948ea2-67db-4bb4-951a-6c1ba09e6d47">
+          <AttributeID>Bin Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b3a1fc17-0bff-4f0b-957b-340352d48d69">
+          <AttributeID>Driver Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4d531d66-209f-40b5-83d6-6080a2e8f8d5">
+          <AttributeID>Complaint Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="abdbacbc-6977-4c6f-897d-73b80a52355b">
+          <AttributeID>Truck Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3af61e39-04ee-43cc-baeb-f92812deaa5b">
+          <AttributeID>Date Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="47a59623-0d29-4864-8b34-24522c7a47c6">
+          <AttributeID>Collection Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="23a3aed7-917d-43a4-a5cd-f41bb263991d">
+          <AttributeID>Zone Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="646afdc8-3671-4760-acfe-84e50627033d">
+          <AttributeID>Collection Weight Kg</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="786cf87b-082d-41dc-9b9b-182fec0fd3e3">
+          <AttributeID>Bin Fill Percentage</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2f7bdbcc-8ee9-4674-b9fd-b2ee0d003b6d">
+          <AttributeID>Days Since Last Collection</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5b8dc7d5-582b-47aa-87f7-be75030d0028">
+          <AttributeID>Maintenance Age Days</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="f06f7fcf-21f8-414d-bb5f-23d82a1293e0">
+      <ID>Dim Maintenance</ID>
+      <Name>Dim Maintenance</Name>
+      <DimensionID>Dim Maintenance</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="2c42aef0-b366-4101-b4ed-c0b9b458ea03">
+          <AttributeID>Maintenance Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="db6ab009-436a-4d7f-af01-23e0820fb572">
+          <AttributeID>Record Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2ccb8f2d-b992-4029-be40-1350c4aade48">
+          <AttributeID>Truck Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8eb4feb7-83fc-4e99-aea2-ee80c1c31a8a">
+          <AttributeID>Service Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6b3b3bde-0b14-4357-8833-3bd81f478147">
+          <AttributeID>Service Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="309ffaec-5a8f-4f47-8fe8-b7cc514c04ec">
+          <AttributeID>Cost</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="41cbc77a-f24f-4ce4-96e0-187067d32bec">
+          <AttributeID>Notes</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c9779dc9-d681-4498-acf1-b7073ab7e1dd">
+          <AttributeID>Maintenance Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4ae09e34-4c5e-4d94-bffb-e0051a255310">
+          <AttributeID>Maintenance Month</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="16fc193b-849c-41cd-b9c2-e161a489a4e1">
+      <ID>Dim Bin</ID>
+      <Name>Dim Bin</Name>
+      <DimensionID>Dim Bin</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="8e3feda7-eacc-4f49-b647-3d7d057de2b1">
+          <AttributeID>Bin Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="78938d59-b1a3-438b-9e6a-6e89f17bae08">
+          <AttributeID>First Collection Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4559ef37-9438-4b83-ba77-160d2f7f8cf4">
+          <AttributeID>Last Collection Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c57d9eb5-a449-4c29-b740-41a67bb2ca56">
+          <AttributeID>Avg Weight Kg</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1bdaa2db-d84e-4d29-9f8b-eb18fbe5b420">
+          <AttributeID>Avg Fill Percentage</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2095e594-78f8-43ae-b589-1692dd42f9ab">
+          <AttributeID>Last Updated Date</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="47aaea89-3254-4917-b7b3-76cc0508453f">
+      <ID>Dim Driver</ID>
+      <Name>Dim Driver</Name>
+      <DimensionID>Dim Driver</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="7f5f2630-4844-4574-9e7e-911f1d9e2e4c">
+          <AttributeID>Driver Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e9cfc4a0-7eee-40bd-b5b4-1eee18824790">
+          <AttributeID>Driver Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="786f731f-5db9-4fe6-a69b-faee4a923c00">
+          <AttributeID>First Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2b69e147-1c58-4e2a-870d-978ea5a745f3">
+          <AttributeID>Last Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="891bc4fa-81df-4379-9c30-5d91a7cad179">
+          <AttributeID>License Class</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="5f351219-61f6-4519-8f8e-5501cc7d7df5">
+          <AttributeID>Hire Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4598b6c4-ad22-4e58-a48e-abc4bc933d0a">
+          <AttributeID>Email</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="62306439-aac9-451a-bd1e-9d3f6c504956">
+          <AttributeID>Phone</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1199b1f7-59af-4bf9-af9e-a860511e0b86">
+          <AttributeID>Address</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="12f14e8b-9ff5-462b-9255-00cbad7d30b5">
+      <ID>Dim Complaint</ID>
+      <Name>Dim Complaint</Name>
+      <DimensionID>Dim Complaint</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="4f1d587e-59f7-4176-9f65-ea5118da2cc0">
+          <AttributeID>Complaint Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="3d1b8d4a-064e-45d4-955a-714f31307c63">
+          <AttributeID>Complaint Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8981c821-42c6-4a0a-901e-afaf69e78e6e">
+          <AttributeID>Bin Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b57a7232-7e1c-4e89-aefa-41d573c312e5">
+          <AttributeID>Type</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d332999e-337d-471e-ade3-f9826fef1117">
+          <AttributeID>Timestamp</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0dcda54c-4bff-49df-b9f0-d99a128f4fdd">
+          <AttributeID>Status</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a3acd3d0-9d0b-4bc2-826c-247b95aeae8e">
+          <AttributeID>Citizen Id</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="c8f2d71a-abb9-413a-8ee8-8521ceabfefa">
+      <ID>Dim Truck</ID>
+      <Name>Dim Truck</Name>
+      <DimensionID>Dim Truck</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="983b6bac-53a1-4e5b-b813-6382cd0e2f1a">
+          <AttributeID>Truck Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a6677073-3446-45c5-9ba3-cad672fb1ea5">
+          <AttributeID>Current Driver Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8b4912f3-3fea-4578-9d19-2853423ebb78">
+          <AttributeID>Truck Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c31a73cd-7487-4474-950d-5dc9238ab1b8">
+          <AttributeID>Purchase Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="dd5d666a-d4b3-4010-8a9f-86296092687e">
+          <AttributeID>Capacity Kg</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="19dd6e75-3220-4c1c-8aef-a9e72dc4a212">
+          <AttributeID>Status</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="cbe6b406-3fc1-453f-86b9-f8047ddb721f">
+      <ID>Dim Date</ID>
+      <Name>Dim Date</Name>
+      <DimensionID>Dim Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="15af206a-7323-460e-87af-779897c3c6ca">
+          <AttributeID>Date Sk</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="36e671c4-ff29-496e-aa68-f32ecef93d54">
+          <AttributeID>Date</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="c9810b6c-7f2f-4473-b532-cb011af9c874">
+          <AttributeID>Day</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e8b709d8-b6f0-4899-b04f-24f32cf97a9b">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6713362f-906f-43d3-88ee-5a7531664b92">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a0024bc0-7738-44dc-acbc-bedf2b197a15">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="023c7cbd-bccc-4701-88d3-a139adee985e">
+          <AttributeID>Day Name</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="8b0e02ab-7c4a-4641-abd5-b273e80b14e4">
+          <AttributeID>Week Of Year</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b8f4f3fc-7015-4457-8666-2c0af4a537bf">
+          <AttributeID>Is Weekend</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="74702bbe-1942-4601-9b6e-91f36a87d8e5">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="175be831-8b4e-4e2a-ab88-cc056730face">
+      <ID>Fact Waste Operations</ID>
+      <Name>Fact Waste Operations</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="86c8d160-9067-4280-9437-352558cb19e4">
+          <ID>Collection Weight Kg</ID>
+          <Name>Collection Weight Kg</Name>
+          <Source dwd:design-time-name="2914d137-cd7a-49e9-b988-143d383b8d41">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="72751f57-6175-42b5-a462-fb64926c0127">
+              <TableID>dbo_FactWasteOperations</TableID>
+              <ColumnID>collection_weight_kg</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c56488a2-96cf-40bb-ae1c-40244a4c2479">
+          <ID>Bin Fill Percentage</ID>
+          <Name>Bin Fill Percentage</Name>
+          <Source dwd:design-time-name="a29e7a2b-7e21-4bfd-82b5-15db51726371">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c88c6b74-26c5-47a8-ad2c-c929351785aa">
+              <TableID>dbo_FactWasteOperations</TableID>
+              <ColumnID>bin_fill_percentage</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="fc23176f-d593-4420-b552-a5a977613691">
+          <ID>Days Since Last Collection</ID>
+          <Name>Days Since Last Collection</Name>
+          <Source dwd:design-time-name="6c73cc09-080c-4835-a710-5dedf2bd1b5c">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6b10add8-39af-4f7f-a494-5013a8b0b6e5">
+              <TableID>dbo_FactWasteOperations</TableID>
+              <ColumnID>days_since_last_collection</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="71365a15-0bd8-4368-a04e-77de8c4fdd4d">
+          <ID>Maintenance Age Days</ID>
+          <Name>Maintenance Age Days</Name>
+          <Source dwd:design-time-name="1a665336-869f-4e37-af34-aea66b6ed2a2">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="29013e75-5907-42b9-9d67-c9aafb7fc0d8">
+              <TableID>dbo_FactWasteOperations</TableID>
+              <ColumnID>maintenance_age_days</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="9ce4d727-ed58-4ce4-b0e4-ba15ccfdf2ce">
+          <ID>Fact Waste Operations Count</ID>
+          <Name>Fact Waste Operations Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="98b6e9cf-5795-4c74-bc80-21a23d52634b">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="6cd16f3c-83de-413d-9874-981f2afae383">
+              <TableID>dbo_FactWasteOperations</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="8cb5da30-3483-4bd3-932b-4f873a4f0004">
+          <CubeDimensionID>Fact Waste Operations</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="e1e47ede-9d82-4d4e-a1cb-84e47e3bdaf4">
+              <AttributeID>Operation Sk</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="eb187232-a0fb-4c1e-a761-89188344761d">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3064d93d-22b3-451b-960a-a5fd733afbca">
+                    <TableID>dbo_FactWasteOperations</TableID>
+                    <ColumnID>operation_sk</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="3f1d8b03-dade-4cbd-8a30-22da92533e17">
+          <CubeDimensionID>Dim Maintenance</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="529caee5-914e-46a9-b059-82f188bf87d5">
+              <AttributeID>Maintenance Sk</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="20004882-92b3-4e92-9997-1117d2d3490f">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e435b141-432f-4454-a785-43a1f62aa25e">
+                    <TableID>dbo_FactWasteOperations</TableID>
+                    <ColumnID>maintenance_sk</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="bb802cbd-242b-4177-b64c-439010ae1d6e">
+          <CubeDimensionID>Dim Bin</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4084b0e1-7bcc-49b6-8afd-f15a85f807fa">
+              <AttributeID>Bin Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="618c4379-8df4-4e8e-98bc-a5691dcaba88">
+                  <DataType>WChar</DataType>
+                  <DataSize>10</DataSize>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="790e3499-72ae-4676-b32d-d767326e4e7f">
+                    <TableID>dbo_FactWasteOperations</TableID>
+                    <ColumnID>bin_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="fed6c072-5ccf-4990-ac42-47e4c8f719a0">
+          <CubeDimensionID>Dim Driver</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="4a310ded-fc28-4ae1-b30e-6537acafe3d7">
+              <AttributeID>Driver Sk</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="8764dc76-6af1-4d50-9261-11a020f92f33">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c35bfc8a-794f-400f-b42d-58bb276b1355">
+                    <TableID>dbo_FactWasteOperations</TableID>
+                    <ColumnID>driver_sk</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="630f79a4-fcb2-42ee-a41a-c509f3363c52">
+          <CubeDimensionID>Dim Complaint</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="7abae289-d29a-4487-9c11-83c34239b4c2">
+              <AttributeID>Complaint Sk</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="42b5b2f6-633b-4f03-8651-d6715c560048">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5d5d5c92-d697-4a26-a93d-6f29d823215c">
+                    <TableID>dbo_FactWasteOperations</TableID>
+                    <ColumnID>complaint_sk</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a23e74fd-76b8-43b2-b10a-a85235de8d19">
+          <CubeDimensionID>Dim Truck</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f4bea902-5e9f-4a81-b8ee-5b5fcfca6f96">
+              <AttributeID>Truck Sk</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="beef4e59-e648-488e-a1f9-78af648e3dc2">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3d774e98-b38a-4f82-b3fb-dfab9b04add5">
+                    <TableID>dbo_FactWasteOperations</TableID>
+                    <ColumnID>truck_sk</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="d064602c-1563-4568-b40e-9b56b80b5786">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c8a8065d-a12a-446e-b691-eac7b82499d7">
+              <AttributeID>Date Sk</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="30341191-e25f-4644-975c-bf10f5cb3023">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bbab3be7-9f2d-4ff5-9446-8b5ab3ae120f">
+                    <TableID>dbo_FactWasteOperations</TableID>
+                    <ColumnID>date_sk</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="d6d03c1c-2c28-4d3c-99c2-879613a7fb39">
+    <DataSourceViewID>DSV_Waste Management DW</DataSourceViewID>
+  </Source>
+  <Kpis>
+    <Kpi dwd:design-time-name="44c20a51-9d2b-4663-8f68-9e966a8db5dc">
+      <ID>KPI</ID>
+      <Name>KPI BinCollect</Name>
+      <AssociatedMeasureGroupID>Fact Waste Operations</AssociatedMeasureGroupID>
+      <Value>[Measures].[Days Since Last Collection]</Value>
+      <Goal>7</Goal>
+      <Status>IIF([Measures].[Days Since Last Collection] &lt;= 7 ,1 ,0)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+    <Kpi dwd:design-time-name="8a118575-4e3d-4718-9d60-4c6c64651809">
+      <ID>KPI 1</ID>
+      <Name>KPI Maintenance</Name>
+      <AssociatedMeasureGroupID>Fact Waste Operations</AssociatedMeasureGroupID>
+      <Value>[Measures].[Maintenance Age Days]</Value>
+      <Goal>90</Goal>
+      <Status>IIF([Measures].[Maintenance Age Days] &lt;= 90 ,1 ,0)</Status>
+      <TrendGraphic>Standard Arrow</TrendGraphic>
+      <StatusGraphic>Gauge - Ascending</StatusGraphic>
+    </Kpi>
+  </Kpis>
+</Cube>

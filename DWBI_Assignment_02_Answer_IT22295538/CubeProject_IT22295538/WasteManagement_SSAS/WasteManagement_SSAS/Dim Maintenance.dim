@@ -1,0 +1,258 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="fc61a193-c11a-4736-8367-5992a4c2e49d" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Maintenance</ID>
+  <Name>Dim Maintenance</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1377" scrolltop="-5649" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="13801" y="16298" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimMaintenance" left="-255" top="-4763" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3789" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000cd0e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimMaintenance" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1377</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-5649</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-255</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-4763</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="0751cae8-6a02-488f-9c79-de6e807dc884">
+    <DataSourceViewID>DSV_Waste Management DW</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="6a83d0c3-9a3c-4fef-82f5-fbd94701f57a">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="fe23f3db-0a64-4181-94d5-bf87c233103d">
+      <ID>Maintenance Sk</ID>
+      <Name>Maintenance Sk</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="d11a4a4b-0fa0-45c0-ad23-50e643ee113e">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7e2dd60f-b773-4c53-ba8b-0b0d4a2c0cf9">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>maintenance_sk</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="af83d0e4-9a74-4dd3-9918-e3365d16f8fc">
+          <AttributeID>Record Id</AttributeID>
+          <Name>Record Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="202242c9-ef98-4f18-9c59-85f0e84c6f91">
+          <AttributeID>Truck Id</AttributeID>
+          <Name>Truck Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a862ec58-000a-4a34-a7c3-e8d0b7a945a0">
+          <AttributeID>Service Date</AttributeID>
+          <Name>Service Date</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="deef0e64-1188-443e-83ac-c654de5e2c28">
+          <AttributeID>Service Type</AttributeID>
+          <Name>Service Type</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a1a3b73f-d028-44e1-95d3-d757bd5262ad">
+          <AttributeID>Cost</AttributeID>
+          <Name>Cost</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="d73a1ab9-5dc1-43b3-a7ac-ed79fef1f255">
+          <AttributeID>Notes</AttributeID>
+          <Name>Notes</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="1ab97b56-2d07-4f2e-8196-021b70a07ccf">
+          <AttributeID>Maintenance Year</AttributeID>
+          <Name>Maintenance Year</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="81835475-d01f-444c-b378-80f71bb74072">
+          <AttributeID>Maintenance Month</AttributeID>
+          <Name>Maintenance Month</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="76523a2b-5384-4b1b-a131-d8e2e3b122a8">
+      <ID>Record Id</ID>
+      <Name>Record Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="81f92c1f-30bb-4ffe-b1b1-6b6b651b03dd">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="cfa9db7c-401c-4731-a5c9-57b5e080b1a0">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>record_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8aa7e782-939a-4237-844d-a3a28d6f3193">
+      <ID>Truck Id</ID>
+      <Name>Truck Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="464c5707-29fc-47e1-90b9-46e99a1e9abf">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e9b2af67-fc74-44cc-95ac-d43c976dbc36">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>truck_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="14723091-247d-450d-8c0d-130bf607fcd9">
+      <ID>Service Date</ID>
+      <Name>Service Date</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1b9ede14-322c-469a-8423-4840019ae3b2">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="f271089d-3b96-42f0-a599-99b0a2c7bbf4">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>service_date</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="107fcb70-8358-403a-981b-a5a5792b27fe">
+      <ID>Service Type</ID>
+      <Name>Service Type</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9ba3aafa-ab52-4036-91f0-0784f5a8362e">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="faed9c4a-e1bd-43ac-8d6f-26cb1dcfd8cb">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>service_type</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="8d104529-334b-489e-b222-5820d0d60aa8">
+      <ID>Cost</ID>
+      <Name>Cost</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e5dd97f3-184c-4da6-96c9-1b085370211d">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c2915e4b-4264-4159-af5b-b0f6e4143c9e">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>cost</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5df3ca38-565a-4a84-980b-bed360f0cc0a">
+      <ID>Notes</ID>
+      <Name>Notes</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e454265f-33c5-4d76-b137-f3d43b9ac8b1">
+          <DataType>WChar</DataType>
+          <DataSize>255</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1833f89a-eb7f-4ea9-8bc9-9a695b7a5753">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>notes</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="a68e2067-6477-4983-990d-769fa2967396">
+      <ID>Maintenance Year</ID>
+      <Name>Maintenance Year</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="512e74fb-6215-449e-94ac-3eaf67fdedd6">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="7e94a8b0-00b1-4bc2-bccc-a513172e4f2f">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>maintenance_year</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d80a198f-9cea-4a44-a7b6-4a3e88bf939e">
+      <ID>Maintenance Month</ID>
+      <Name>Maintenance Month</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="219e9c36-eed7-4362-8cc9-a6081ade6fbd">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c73b805f-89d4-4f1b-a49c-5f812725b22e">
+            <TableID>dbo_DimMaintenance</TableID>
+            <ColumnID>maintenance_month</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>
